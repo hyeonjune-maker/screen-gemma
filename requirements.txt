@@ -1,0 +1,11 @@
+Pillow>=10.0
+requests>=2.31
+
+# Optional but recommended for fast OCR mode on Windows.
+winrt-Windows.Foundation>=3.2.1; platform_system == "Windows"
+winrt-Windows.Foundation.Collections>=3.2.1; platform_system == "Windows"
+winrt-Windows.Globalization>=3.2.1; platform_system == "Windows"
+winrt-Windows.Graphics.Imaging>=3.2.1; platform_system == "Windows"
+winrt-Windows.Media.Ocr>=3.2.1; platform_system == "Windows"
+winrt-Windows.Storage>=3.2.1; platform_system == "Windows"
+winrt-Windows.Storage.Streams>=3.2.1; platform_system == "Windows"

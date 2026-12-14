@@ -1,0 +1,6 @@
+# Optional backend for users with enough VRAM/RAM for the original HF weights.
+# For RTX 4060 4GB, prefer the default Ollama backend.
+accelerate>=1.7
+huggingface-hub>=0.30
+safetensors>=0.4
+transformers>=4.52
